@@ -11,7 +11,7 @@ In Last Odyssey, a Villain is a kind of Antagonist that is defined by something 
 
 ## How Villains Earn <abbr title = "anima">🜉</abbr>
 
-New Villains created by the <abbr title="game master">GM</abbr> begin with starting <abbr title = "anima">🜉</abbr> taken from the [<abbr title = "anima">🜉</abbr> Pool](/srd/anima/spending#term-anima-pool).  There are four circumstances under which a Villain will earn more:
+New Villains created by the <abbr title="game master">GM</abbr> begin with starting <abbr title = "anima">🜉</abbr> taken from the [<abbr title = "anima">🜉</abbr> Pool](/srd/anima/using#term-anima-pool).  There are four circumstances under which a Villain will earn more:
 *  For each <abbr title = "anima">🜉</abbr> the [players](/srd/glossary#term-player) spend in order to thwart the Villain's Ambition, the Villain will earn 1 <abbr title = "anima">🜉</abbr>.  This includes <abbr title = "anima">🜉</abbr> they spend to succeed in [trials](/srd/discovery/trials).
 *  Every time the players advance the Villain's Ambition of their own free will, knowingly or otherwise, the Villain will earn 1 <abbr title = "anima">🜉</abbr>.
 *  Every time the Villain achieves their Ambition, they earn 5 <abbr title = "anima">🜉</abbr>.
@@ -25,7 +25,7 @@ Villains can spend <abbr title = "anima">🜉</abbr> to subvert player goals for
 |:-|:-|:-|
 |Interrupt|1 <abbr title = "anima">🜉</abbr>|A Villain may take one additional action during, before, or after another [character's](/srd/glossary#term-character) [turn](/srd/combat/round#term-turn).|
 |Intervene|3 <abbr title = "anima">🜉</abbr>|When the narrative or mechanics indicate that a Hero would succeed at doing something to thwart a Villain's Ambition, such as after a [trial](/srd/discovery/trials), the Villain may make them fail instead.|
-|Kill|3 <abbr title = "anima">🜉</abbr>|If at least one Hero is [downed](/srd/combat/injuries#term-downed) during the [Paradigm Phase](/srd/combat/round#term-paradigm-phase), a Villain may grant them [True Death](/srd/anima/true-death).  This counts as a [paradigm action](/srd/anima/antagonists/paradigm#term-paradigm-action) when used.|
+|Kill|3 <abbr title = "anima">🜉</abbr>|If at least one Hero is [downed](/srd/combat/injuries#term-downed) during the [Paradigm Phase](/srd/combat/round#term-paradigm-phase), a Villain may grant them [True Death](/srd/anima/true-death).  This counts as a [paradigm action](/srd/anima/antagonists/fighting#term-paradigm-action) when used.|
 |Summon Eidolon|5 <abbr title = "anima">🜉</abbr>|A Villain may summon their [eidolon](/srd/heroes/eidolons#term-eidolon).  The same rules apply for a Villain's eidolon that apply for a Hero's, including that the Villain must spend 1 <abbr title = "anima">🜉</abbr> per [round](/srd/combat/round#term-round) to keep their eidolon on the field, with the exception that the Villain may summon their eidolon as a reaction to a player summoning theirs before the player's eidolon can act.|
 |Sacrifice|10 <abbr title = "anima">🜉</abbr>|A Villain may grant a Hero True Death out of combat.|
 
@@ -44,16 +44,18 @@ Nothing else that a Villain does requires <abbr title = "anima">🜉</abbr> besi
 ## Villainous Eidolons
 
 In addition to their own powers, Villains also have eidolons they summon during combat.  The power of a Villain's eidolon corresponds to their current lowest-tier form.  It has this form's element and its statistics are calculated from the form's underlying attributes.  The formulae for its statistics are as follows:
-*  The eidolon's _[Health](/srd/heroes/numbers#term-health)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Toughness</mtext><mo>)</mo><mo>x</mo><mn>5</mn> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>5</mn></math>
-*  The eidolon's _Physical Attack_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Aggression</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Cunning</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo></math>
-*  The eidolon's _Magical Attack_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Magic</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Aggression</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo></math>
-*  The eidolon's _[Physical Defense](/srd/heroes/numbers#term-physical-defense)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Toughness</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo></math>
-*  The eidolon's _[Magical Defense](/srd/heroes/numbers#term-magical-defense)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Magic</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo></math>
-*  The eidolon's _[Evasion](/srd/heroes/numbers#term-evasion)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Cunning</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo></math>
-*  The eidolon's _[Resistance](/srd/heroes/numbers#term-resistance)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Toughness</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo></math>
-*  The eidolon's _[Physical Accuracy](/srd/heroes/numbers#term-physical-accuracy), [Magical Accuracy](/srd/heroes/numbers#term-magical-accuracy),_ and _[Status Accuracy](/srd/heroes/numbers#term-status-accuracy)_ are their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Aggression</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Cunning</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo></math>
+*  The eidolon's _[Health](/srd/heroes/numbers#term-health)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Toughness</mtext><mo>)</mo><mo>x</mo><mn>5</mn> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>10</mn></math>
+*  The eidolon's _Physical Attack_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Aggression</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Cunning</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>2</mn></math>
+*  The eidolon's _Magical Attack_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Magic</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Aggression</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>2</mn></math>
+*  The eidolon's _[Physical Defense](/srd/heroes/numbers#term-physical-defense)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Toughness</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>2</mn></math>
+*  The eidolon's _[Magical Defense](/srd/heroes/numbers#term-magical-defense)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Magic</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>2</mn></math>
+*  The eidolon's _[Evasion](/srd/heroes/numbers#term-evasion)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Cunning</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>2</mn></math>
+*  The eidolon's _[Resistance](/srd/heroes/numbers#term-resistance)_ is their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Toughness</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>2</mn></math>
+*  The eidolon's _[Physical Accuracy](/srd/heroes/numbers#term-physical-accuracy), [Magical Accuracy](/srd/heroes/numbers#term-magical-accuracy),_ and _[Status Accuracy](/srd/heroes/numbers#term-status-accuracy)_ are their summoner's <math xmlns = "https://www.w3.org/1998/Math/MathML"><mo>(</mo><mtext>Aggression</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Cunning</mtext><mo>)</mo> <mo>+</mo> <mo>(</mo><mtext>Tier</mtext><mo>)</mo><mo>x</mo><mn>2</mn></math>
 
-As with [warrior creation,](/srd/warriors/creation) an eidolon's attributes are totally hidden from the players, and thus their statistics may be adjusted as needed.  A Villain's eidolon possesses the Attack and Full Restore abilities that a Hero eidolon has, and may also use the Villain's paradigm actions as abilities if they have any.  The cost of using them is the same as for the Villain, but they are used as normal actions instead, with their corresponding AP cost.
+As with [warrior creation,](/srd/warriors/creation) an eidolon's attributes are totally hidden from the players, and thus their statistics may be adjusted as needed.  In addition, all statistics are rounded to the nearest integer.  
+
+A Villain's eidolon possesses the Attack and Full Restore abilities that a Hero eidolon has, and may also use the Villain's paradigm actions as abilities if they have any.  The cost of using them is the same as for the Villain, but they are used as normal actions instead, with their corresponding AP cost.
 
 ## Villain Creation
 

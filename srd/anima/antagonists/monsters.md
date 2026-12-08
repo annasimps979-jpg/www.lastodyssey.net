@@ -11,7 +11,7 @@ One of the two forms of Antagonist in Last Odyssey is the Monster.  Every Monste
 
 ## How Monsters Accrue <abbr title = "anima">🜉</abbr>
 
-New Monsters created by the <abbr title="game master">[GM](/srd/glossary#term-gm)</abbr> begin with up to 10 <abbr title = "anima">🜉</abbr> taken from the [<abbr title = "anima">🜉</abbr> Pool](/srd/anima/spending#term-anima-pool).  During the [campaign](/srd/glossary#term-campaign), there are four ways that a Monster can earn more:
+New Monsters created by the <abbr title="game master">[GM](/srd/glossary#term-gm)</abbr> begin with up to 10 <abbr title = "anima">🜉</abbr> taken from the [<abbr title = "anima">🜉</abbr> Pool](/srd/anima/using#term-anima-pool).  During the [campaign](/srd/glossary#term-campaign), there are four ways that a Monster can earn more:
 *  For each <abbr title = "anima">🜉</abbr> that [players](/srd/glossary#term-player) spend while inside of a Monster's Domain, the Monster earns 1 <abbr title = "anima">🜉</abbr>.  This effect takes precedence over <abbr title = "anima">🜉</abbr> earned by a Villain.
 *  Each time the players perform an [action](/srd/glossary#term-action) to significantly expand a Monster's Domain, whether willingly or otherwise, the Monster gains 1 <abbr title = "anima">🜉</abbr>.
 *  Every time the Monster significantly expands its Domain or acquires a new one, it gains 5 <abbr title = "anima">🜉</abbr>.
