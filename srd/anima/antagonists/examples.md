@@ -95,7 +95,7 @@ Entire [adventures](/srd/glossary#term-adventure) or even [campaigns](/srd/gloss
 |Inspire|Multi|2 AP, 10 MP|Increases the Physical Attack of the War Leader and all of their allies by one step on the [Bonus Tracker](/srd/combat/glamors#term-bonus-tracker).|
 |Command|Ally|1 AP|This ability works the same as the [Commander's](/srd/heroes/archetypes/commander) Orders ability.  The War Leader can use it once per battle.|
 |Lead By Example|Passive|N/A|While the War Leader is on the battlefield, any allies will share all of its charms and [hexes](/srd/combat/glamors#term-hex) on the Bonus Tracker.|
-|Dragonslayer|[Paradigm Action](/srd/anima/antagonists/paradigm#term-paradigm-action)|1 [<abbr title = "anima">🜉</abbr>](/srd/anima#term-anima)|The War Leader makes a strike that deals 4x physical colorless damage on a hit against targets with full HP.  If the target is not at full HP, the attack deals 2x damage instead.|
+|Dragonslayer|[Paradigm Action](/srd/anima/antagonists/fighting#term-paradigm-action)|1 [<abbr title = "anima">🜉</abbr>](/srd/anima#term-anima)|The War Leader makes a strike that deals 4x physical colorless damage on a hit against targets with full HP.  If the target is not at full HP, the attack deals 2x damage instead.|
 
 ### Form 2: Leshen (Villain 4, Demon, Wood)
 

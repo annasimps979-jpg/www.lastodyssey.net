@@ -13,10 +13,8 @@ Some of the warriors that the [players](/srd/glossary#term-player) face are more
 *  _<dfn id = "term-villain">Villains</dfn>_ are driven by their ego to accrue political and social power.  A Villain's defining trait is their _Ambition,_ which is a single goal that motivates everything that they do.
 *  _<dfn id = "term-monster">Monsters</dfn>_ are driven by their instincts to accumulate more territory and raw strength.  A Monster's defining trait is their _Domain,_ which is a territory in the overworld where they are able to act outside of normal constraints.
 
-- What They Can Do to You
-    - [Paradigm Actions:](/srd/anima/antagonists/paradigm) Special [combat](/srd/combat) maneuvers that only Antagonists can make.
-- What You Can Do to Them
-    - [Defeating Antagonists:](/srd/anima/antagonists/defeat) How to take down an Antagonist, and the rewards for doing so.
+- How to Confront Them
+    - [Fighting Antagonists:](/srd/anima/antagonists/fighting) The powers Antagonists can bring against you, and how you can take them down in turn.
 - The Two Major Types
     - [Monsters:](/srd/anima/antagonists/monsters) Antagonists that occupy a space in the overworld called their [Domain](/srd/anima/antagonists/monsters#term-domain) and seek to gather <abbr title = "anima">🜉</abbr> in order to expand it.
     - [Villains:](/srd/anima/antagonists/villains) Antagonists that accumulate <abbr title = "anima">🜉</abbr> for the purpose of doggedly pursuing a single [Ambition](/srd/anima/antagonists/villains#term-ambition).
